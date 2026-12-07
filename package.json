@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "esbuild worker.mjs --bundle --platform=browser --format=esm --target=es2022 --outfile=dist/worker.js",
-    "deploy": "wrangler deploy"
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@x402/core": "2.30.0",
