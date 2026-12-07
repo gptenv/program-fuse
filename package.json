@@ -1,0 +1,22 @@
+{
+  "name": "program-fuse",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild worker.mjs --bundle --platform=browser --format=esm --target=es2022 --outfile=dist/worker.js",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "@x402/extensions": "2.30.0",
+    "@x402/hono": "2.30.0",
+    "hono": "4.13.7",
+    "url": "^0.11.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "wrangler": "4.171.0"
+  }
+}
